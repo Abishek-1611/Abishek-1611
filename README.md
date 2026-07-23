@@ -1,1 +1,1 @@
-<img src="abishek-k-synthware-banner.svg" alt="Logo" width="2000" >
+<img src="abishek-k-synthwave-banner.svg" alt="Logo" width="2000" >
